@@ -2,7 +2,7 @@
 # By: Ashley Bergman and Spencer Givan
 
 # Summary
-The purpose of this lab is to learn a simple method of creating an app for Android devices. 
+The purpose of this lab is to learn a simple method of creating an app for Android devices. For our app, we created a simple survey with two questions that generated an answer for the person taking it based on their answers. It is very simple to use and could be used by children or adults. 
 
 # Materials
 * Laptop with App Inventor installed 
