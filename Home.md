@@ -11,7 +11,12 @@ The purpose of this lab is to learn a simple method of creating an app for Andro
 # Assembly Procedure
 * Setup a computer capable of running App Inventor, an entirely web based application
 * Our app idea was a simple survey with two questions in which you had to select 1 of 3 options for the first question and 1 of 2 options for the second question. The player then typed their name and pressed a button that said "How'd you do?" Only 1 answer was correct for each question. If the correct answers were selected the player got a message that said "(Their name) you are a WINNER!" and if the incorrect answers were selected the player got a message that said "(Their name) you are a LOSER!" 
+
+![pastedImage (1)](https://user-images.githubusercontent.com/46691767/55674129-8317a800-587e-11e9-873b-e261df92437f.png)
+
 * Use MIT App Inventor settings to create buttons, check boxes, and text boxes.
+
+![pastedImage](https://user-images.githubusercontent.com/46691767/55674144-8e6ad380-587e-11e9-897e-e71387703e7a.png)
 
 # Test Equipment
 * Android phone
