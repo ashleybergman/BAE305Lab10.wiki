@@ -14,9 +14,11 @@ The purpose of this lab is to learn a simple method of creating an app for Andro
 
 ![pastedImage (1)](https://user-images.githubusercontent.com/46691767/55674129-8317a800-587e-11e9-873b-e261df92437f.png)
 
-* Use MIT App Inventor settings to create buttons, check boxes, and text boxes.
+* Use MIT App Inventor settings to create buttons, check boxes, and text boxes. Our blocks we chose are pictured below:
 
 ![pastedImage](https://user-images.githubusercontent.com/46691767/55674144-8e6ad380-587e-11e9-897e-e71387703e7a.png)
+
+We used a "When" function and included 5 "if" statements and one "set" function. So when the last button was clicked, the text in the text box was used to display the player's name and the boxes that were checked determined whether "WINNER" or "LOSER" was displayed.
 
 # Test Equipment
 * Android phone
