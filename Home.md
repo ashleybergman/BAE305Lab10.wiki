@@ -1,0 +1,25 @@
+# Lab 10: Android Apps
+# By: Ashley Bergman and Spencer Givan
+
+# Summary
+The purpose of this lab is to learn a simple method of creating an app for Android devices. 
+
+# Materials
+* Laptop with App Inventor installed 
+* Android phone
+
+# Assembly Procedure
+* Setup a computer capable of running App Inventor, an entirely web based application
+* Our app idea was a simple survey with two questions in which you had to select 1 of 3 options for the first question and 1 of 2 options for the second question. The player then typed their name and pressed a button that said "How'd you do?" Only 1 answer was correct for each question. If the correct answers were selected the player got a message that said "(Their name) you are a WINNER!" and if the incorrect answers were selected the player got a message that said "(Their name) you are a LOSER!" 
+* Use MIT App Inventor settings to create buttons, check boxes, and text boxes.
+
+# Test Equipment
+* Android phone
+
+# Test Procedure
+* Connected android phone to our laptop to see if the app worked and ran smoothly. 
+
+# Results 
+* When tested, our app did exactly what it was supposed to do and the functions worked as expected. 
+
+# Discussion 
