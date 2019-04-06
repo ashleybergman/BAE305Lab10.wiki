@@ -30,3 +30,4 @@ We used a "When" function and included 5 "if" statements and one "set" function.
 * When tested, our app did exactly what it was supposed to do and the functions worked as expected. 
 
 # Discussion 
+Our .aia file can be found in the code section of GitHub.
